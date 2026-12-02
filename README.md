@@ -16,6 +16,34 @@ Instead of relying solely on CVSS severity, the application combines vulnerabili
 
 The application provides an interactive security dashboard through which analysts can import vulnerability inventories, perform risk assessments and review remediation priorities.
 
+## Application Demonstration
+
+Explore the VulnPrior application through its dashboard,
+vulnerability register, asset inventory, threat intelligence,
+remediation center and reporting interface.
+
+- [Application Screenshots](screenshots.md)
+- [Risk Scoring Methodology](docs/risk_model.md)
+- [Testing and Validation](docs/testing_results.md)
+
+### Sample Assessment Results
+
+| Metric | Result |
+|---|---:|
+| Total Vulnerability Findings | 10 |
+| Critical Priority | 9 |
+| High Priority | 0 |
+| Medium Priority | 1 |
+| Known Exploited Vulnerabilities | 9 |
+| Affected Assets | 10 |
+| Internet-Facing Assets | 5 |
+| Findings Associated with Known Ransomware Use | 6 |
+
+These results were obtained using a sample vulnerability
+inventory on 3 December 2026.
+
+
+
 ## Problem Statement
 
 Organizations frequently deal with large numbers of identified vulnerabilities but have limited time and resources for remediation.
@@ -219,6 +247,11 @@ The sample inventory does not represent vulnerabilities discovered in an actual 
 
 ```text
 VulnPrior/
+├── .streamlit/
+│   └── config.toml
+├── docs/
+│   ├── risk_model.md
+│   └── testing_results.md
 ├── app.py
 ├── nvd_api.py
 ├── epss_api.py
@@ -231,6 +264,7 @@ VulnPrior/
 ├── test_missing_intelligence.csv
 ├── test_mixed_risk.csv
 ├── .gitignore
+├── screenshots.md
 └── README.md
 ```
 
