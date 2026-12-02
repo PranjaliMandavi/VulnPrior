@@ -1,0 +1,2 @@
+asset_id,asset_name,cve_id,asset_criticality,internet_facing
+T301,Test Server,CVE-2099-999999,4,Yes

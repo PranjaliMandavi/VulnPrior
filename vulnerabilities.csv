@@ -1,0 +1,11 @@
+asset_id,asset_name,cve_id,asset_criticality,internet_facing
+A001,Web Server,CVE-2021-44228,5,Yes
+A002,VPN Gateway,CVE-2023-4966,5,Yes
+A003,Windows Workstation,CVE-2023-23397,3,No
+A004,File Server,CVE-2017-0144,4,No
+A005,Application Server,CVE-2022-22965,4,Yes
+A006,Linux Server,CVE-2021-3156,3,No
+A007,Transfer Server,CVE-2023-34362,5,Yes
+A008,Windows Server,CVE-2021-34527,4,No
+A009,Web Application,CVE-2024-3400,5,Yes
+A010,Development Server,CVE-2023-38545,2,No

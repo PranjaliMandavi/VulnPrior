@@ -1,0 +1,6 @@
+asset_id,asset_name,cve_id,asset_criticality,internet_facing
+T001,Production Web Server,CVE-2021-44228,5,Yes
+T002,Corporate VPN,CVE-2024-3400,5,Yes
+T003,Employee Workstation,CVE-2023-23397,3,No
+T004,Development Server,CVE-2023-38545,2,No
+T005,Internal Linux Server,CVE-2021-3156,3,No
